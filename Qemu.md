@@ -9,3 +9,5 @@
   -serial stdio \
   -append "$(<cmdline.txt)"
 ```
+
+after first boot `cmdline.txt` inside image will be updated
