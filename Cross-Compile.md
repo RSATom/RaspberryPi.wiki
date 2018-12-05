@@ -1,5 +1,5 @@
 ### Write image to SD card
-`sudo dd bs=4M if=2017-11-29-raspbian-stretch-lite.img of=/dev/sdc conv=fsync status=progress`
+`sudo dd bs=4M if=2018-11-13-raspbian-stretch-lite.img of=/dev/sdc conv=fsync status=progress`
 
 ### Cross Compile with `cmake`
 `sudo apt install g++-arm-linux-gnueabihf gdb-multiarch`  
