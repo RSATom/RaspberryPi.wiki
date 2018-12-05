@@ -7,6 +7,8 @@ Create empty `ssh` file on `boot` partition.
 ### Prepare sysroot
 Run `sysroot-sync.sh`
 
+### Copy ssh key
+`sshpass -p "raspberry" ssh-copy-id pi@raspberrypi`
 
 ### Cross Compile with `cmake`
 `sudo apt install g++-arm-linux-gnueabihf gdb-multiarch`  
