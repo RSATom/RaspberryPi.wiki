@@ -4,6 +4,10 @@
 ### Enable ssh access
 Create empty `ssh` file on `boot` partition.
 
+### prepare sysroot
+Run `sysroot-sync.sh`
+
+
 ### Cross Compile with `cmake`
 `sudo apt install g++-arm-linux-gnueabihf gdb-multiarch`  
 `cmake -DCMAKE_TOOLCHAIN_FILE=~/RaspberryPi/rpi-toolchain.cmake`
