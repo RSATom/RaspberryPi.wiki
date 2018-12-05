@@ -9,7 +9,7 @@ Create empty `ssh` file on `boot` partition.
 
 ### Prepare sysroot
 `git clone https://github.com/RSATom/RaspberryPi.git ~\RaspberryPi`  
-`cd ~\RaspberryPi && ./sysroot-sync.sh`
+`cd ~/RaspberryPi && ./sysroot-sync.sh`
 
 ### Cross Compile with `cmake`
 `sudo apt install g++-arm-linux-gnueabihf gdb-multiarch`  
