@@ -8,7 +8,7 @@ Create empty `ssh` file on `boot` partition.
 `sshpass -p "raspberry" ssh-copy-id pi@raspberrypi`
 
 ### Prepare sysroot
-`git clone https://github.com/RSATom/RaspberryPi.git ~\RaspberryPi`  
+`git clone https://github.com/RSATom/RaspberryPi.git ~/RaspberryPi`  
 `cd ~/RaspberryPi && ./sysroot-sync.sh`
 
 ### Cross Compile with `cmake`
