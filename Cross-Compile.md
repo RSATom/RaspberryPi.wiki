@@ -4,7 +4,7 @@
 ### Enable ssh access
 Create empty `ssh` file on `boot` partition.
 
-### prepare sysroot
+### Prepare sysroot
 Run `sysroot-sync.sh`
 
 
