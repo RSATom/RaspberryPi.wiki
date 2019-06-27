@@ -8,3 +8,6 @@ In `/etc/ssh/sshd_config` set:
 
 ## Disable user login by password
 `passwd -l user`
+
+## Rotate screen on Official Raspberri Pi Touchscreen
+Add `lcd_rotate=2` to `/boot/config.txt`
