@@ -3,6 +3,9 @@ In `/etc/ssh/sshd_config` set:
 * `ChallengeResponseAuthentication no`
 * `PasswordAuthentication no`
 
+### Enable ssh access
+Create empty `ssh` file on `boot` partition.
+
 ## Create user without ability login by password
 `sudo adduser --disabled-login --gecos "" user`
 
