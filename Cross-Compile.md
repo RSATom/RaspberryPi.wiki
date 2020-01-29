@@ -1,5 +1,5 @@
 ### Write image to SD card
-`sudo dd bs=4M if=2019-09-26-raspbian-buster-lite.img of=/dev/sdc conv=fsync status=progress`
+`sudo dd bs=4M if=2019-09-26-raspbian-buster-lite.img of=/dev/sde conv=fsync status=progress`
 
 ### Enable ssh access
 Create empty `ssh` file on `boot` partition.
