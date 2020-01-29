@@ -1,13 +1,14 @@
+## Enable ssh access
+
+Create empty `ssh` file on `boot` partition.
+
+## Copy ssh key
+`sshpass -p "raspberry" ssh-copy-id pi@raspberrypi`
+
 ## Disable password authentication
 In `/etc/ssh/sshd_config` set:
 * `ChallengeResponseAuthentication no`
 * `PasswordAuthentication no`
-
-### Enable ssh access
-
-Create empty `ssh` file on `boot` partition.
-### Copy ssh key
-`sshpass -p "raspberry" ssh-copy-id pi@raspberrypi`
 
 ## Create user without ability login by password
 `sudo adduser --disabled-login --gecos "" user`
