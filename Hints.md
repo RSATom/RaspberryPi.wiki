@@ -23,13 +23,6 @@ In `/etc/ssh/sshd_config` set:
 ## Rotate screen on Official Raspberri Pi Touchscreen
 Add `lcd_rotate=2` to `/boot/config.txt`
 
-## Fix `kmssink` GStreamer element on official Raspberry Pi Touchscreen
-Switch GL driver:
-* Launch `raspi-config`
-* Open `Advanced Options` -> `GL Driver`
-* Select `G2 GL (Full KMS)` and press `Ok`
-* Press `Finish` and reboot
-
 ## Fix screen orientation on official Raspberry Pi Touchscreen after switching to GL driver
 Add to the end of first line inside `/boot/cmdline.txt` following piece:
 ` video=DSI-1:800x600M,rotate=180`
